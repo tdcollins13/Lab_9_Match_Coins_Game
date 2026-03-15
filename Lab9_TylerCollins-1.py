@@ -3,12 +3,15 @@ File Name: Lab9_TylerCollins-1.py
 Author: Tyler D. Collins
 Date: 3/15/2026
 
-Purpose:
+Purpose: The purpose of this program is to use a function and imported classes 
+to define and run the Coin Match Game. This file's main() function contains the 
+instructions and logic to play the Coin Match Game by interacting with 
+prompts/outpus in the terminal.
 """
 
 from player import Player
 
-# Function containing logic for the Match Coins Game
+# Function containing logic for the Coin Match Game
 def main():
     # Assign players using Player class
     player_1 = Player("Player 1")
@@ -65,7 +68,6 @@ def main():
     else:
         print("Its a draw!\n")
 
-
-
+# When file is run, the function above is performed to play the Coin Match Game
 if __name__ == "__main__":
     main()

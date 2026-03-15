@@ -3,7 +3,11 @@ File Name: player.py
 Author: Tyler D. Collins
 Date: 3/15/2026
 
-Purpose:
+Purpose: The purpose of this module is to create a class 'Player' that 
+represents an individual player in the Coin Match Game contained in the 
+Lab9_TylerCollins-1.py file. Each player in the Player class has a name, 
+wallet, and coin to flip (attributes) as well as methods that simulate the 
+tossing of the player's coin and updates to their wallet.
 """
 
 from coin import Coin

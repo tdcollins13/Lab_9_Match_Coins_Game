@@ -3,7 +3,9 @@ File Name: coin.py
 Author: Tyler D. Collins
 Date: 3/15/2026
 
-Purpose:
+Purpose: The purpose of this module is to declare a class 'Coin' that 
+represents a single coin with 2 sides as Heads and Tails. This class is used to 
+play the Coin Match Game contained in the Lab9_TylerCollins-1.py file.
 """
 
 import random
@@ -21,9 +23,9 @@ class Coin:
     def toss(self):
         coin_flip: int = random.randint(0,1)
         if coin_flip == 0:
-            self.__sideup = 'Heads'
+            self.__sideup: str = 'Heads'
         else:
-            self.__sideup = 'Tails'
+            self.__sideup: str = 'Tails'
     
     def get_sideup(self):
         return self.__sideup
