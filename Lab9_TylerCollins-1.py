@@ -14,6 +14,14 @@ def main():
     player_1 = Player("Player 1")
     player_2 = Player("Player 2")
 
+    # Provide Game Rules at start of game
+    print("\n--- Coin Match Game ---")
+    print("Rules:")
+    print("Starting with 20 coins each, Player 1 and Player 2 both flip a coin.")
+    print("If the coin tosses match, Player 1 steals a coin from Player 2.")
+    print("If the coin tosses DO NOT match, Player 2 steals a coin from Player 1")
+    print("Whichever player ends with more coins wins! Choose your player and begin!")
+
     # Prompt user to begin the game, entering the while loop
     play_game = str(input("\nDo you want to toss the coins? (y/n): "))
     while play_game.lower() == 'y':
@@ -45,6 +53,19 @@ def main():
 
         # Prompt the user to keep playing or end the game
         play_game = str(input("\nToss the coins again? (y/n): "))
+
+    # Provide a Final Score and declare the winner
+    print("\n--- Final Score ---")
+    print(f"Player 1: {player_1.get_wallet()}")
+    print(f"Player 2: {player_2.get_wallet()}")
+    if player_1.get_wallet() > player_2.get_wallet():
+        print("Player 1 wins!\n")
+    elif player_1.get_wallet() < player_2.get_wallet():
+        print("Player 2 wins!\n")
+    else:
+        print("Its a draw!\n")
+
+
 
 if __name__ == "__main__":
     main()
